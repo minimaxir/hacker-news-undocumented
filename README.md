@@ -118,9 +118,9 @@ If you need something deleted but you can't, you'll have to message [hn@ycombina
 ### Unvote Time Limits
 After a user votes on a post or comment, it can be unvoted [**within 1 hour**](https://news.ycombinator.com/item?id=12073806). After that time, the vote becomes permanent.
 
-### Comment Collapsing
+### Comment Collapsing/Expanding
 
-Comments can be collapsed by clicking the `[+]` icon to improve readability.`[flagged]` comments are sometimes collapsed by default, and moderators can set a comment to automatically be collapsed if necessary (e.g. meta-discussion).
+Comments can be collapsed by clicking the `[-]` icon to improve readability and collapsed comments can be expanded by clicking the `[+]` icon.`[flagged]` comments are sometimes collapsed by default, and moderators can set a comment to automatically be collapsed if necessary (e.g. meta-discussion).
 
 When a comment thread is collapsed, the `[x more]` number on the right indicates the total number of hidden children comments.
 
