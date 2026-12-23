@@ -207,7 +207,6 @@ Hacker News maintains a [list of useful links](https://news.ycombinator.com/list
 - [/noobstories](https://news.ycombinator.com/noobstories) — Show submissions from new accounts
 - [/noobcomments](https://news.ycombinator.com/noobcomments) — List comments from new accounts
 - [/pool](https://news.ycombinator.com/pool) — Links selected for a [second chance](https://news.ycombinator.com/item?id=26998308) at the front page
-- [/shownew](https://news.ycombinator.com/shownew) — View new Show HN links
 - [/invited](https://news.ycombinator.com/invited) — List of stories deemed interesting whose author was invited to repost in order to give them a second chance because they didn't catch interest at the first submit. More information here: https://news.ycombinator.com/item?id=20508960
 - [/shownew](https://news.ycombinator.com/shownew) — View new [Show HN](https://news.ycombinator.com/show) links
 - [/asknew](https://news.ycombinator.com/asknew) — Latest [Ask HN](https://news.ycombinator.com/ask) (text) posts
